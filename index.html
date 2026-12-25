@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#242933">
+<title>AA</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="lock" class="lock" hidden>
+  <img src="icon-192.png" width="72" height="72" alt="">
+  <h1>Enter your passphrase</h1>
+  <p>You only do this once on this device.</p>
+  <form id="lockform">
+    <label for="pw">Passphrase</label>
+    <input id="pw" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="xxxx-xxxx-xxxx-xxxx" required>
+    <button type="submit" id="unlock">Unlock</button>
+    <p id="lockmsg" role="alert"></p>
+  </form>
+</main>
+<div id="app" hidden>
+  <header class="top"><h1 id="title">Overview</h1><button id="reload" type="button">Check for new</button></header>
+  <p id="fresh" class="fresh" role="status"></p>
+  <main id="page"></main>
+  <nav class="tabs" aria-label="Pages">
+    <button type="button" data-tab="overview">Overview</button>
+    <button type="button" data-tab="apps">Applications</button>
+    <button type="button" data-tab="bots">Bots</button>
+  </nav>
+</div>
+<noscript>This page needs JavaScript to unlock.</noscript>
+<script src="app.js"></script>
+</body>
+</html>
